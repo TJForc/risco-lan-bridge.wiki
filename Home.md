@@ -1,5 +1,6 @@
 Welcome to the risco-lan-bridge wiki!
 
 [Prerequisites](https://github.com/TJForc/risco-lan-bridge/wiki/Prerequisites)
+
 [Initialization and launch of the connection](https://github.com/TJForc/risco-lan-bridge/wiki/Initialization-and-launch-of-the-connection)
 
