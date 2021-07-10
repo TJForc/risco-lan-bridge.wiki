@@ -4,3 +4,15 @@ Welcome to the risco-lan-bridge wiki!
 
 [Initialization and launch of the connection](https://github.com/TJForc/risco-lan-bridge/wiki/Initialization-and-launch-of-the-connection)
 
+Peripheral devices
+
+> System Panel
+
+> Zones
+
+> Outputs
+
+> Partitions
+
+FAQ
+
