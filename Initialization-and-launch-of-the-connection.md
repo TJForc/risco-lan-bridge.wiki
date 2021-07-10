@@ -9,6 +9,7 @@ You will thus obtain an object allowing you to instantiate the following sub-obj
 * LightSYS
 * ProSYSPlus
 * GTPlus
+
 *Currently, the ProSYSPLus and GTPlus panels are identical, so you can instantiate one or the other if you have one of these two panels BUT, in the case of a different choice of evolution for these two products it is preferable to consider them as two different panel.*
 ## Options
 
