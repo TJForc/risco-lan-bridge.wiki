@@ -79,7 +79,7 @@ For a manual connection (Autoconnect options disabled), you will have to initiat
 RPanel.Connect();
 ```
 ## Events 
-Once the connection is successful and all devices discovered, the Panel Object will be ready to operate and emit an event 'SystemInitComplete' to signify that it is operational.
+Once the connection is successful and all devices discovered, the Panel Object will be ready to operate and emit an event _'SystemInitComplete'_ to signify that it is operational.
 
 You can then intercept this event and act as you wish:
 ```
