@@ -1,6 +1,6 @@
 **I do not know the IP address of my control panel?**
 
-I do not know the TCP port of my control unit?
+**I do not know the TCP port of my control unit?**
 
 **I do not know the access code of my control unit?**
 By default this code is 5678 but it may have been changed during installation (rare).
