@@ -14,5 +14,5 @@ Peripheral devices
 
 > Partitions
 
-FAQ
+[FAQ](https://github.com/TJForc/risco-lan-bridge/wiki/FAQ)
 
