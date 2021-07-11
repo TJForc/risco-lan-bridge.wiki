@@ -4,7 +4,7 @@ Each zone represents an Object having several properties and events allowing to 
 The call of a particular zone is done by invoking the ById method of the 'Zones' object
 ```
 // Zone Object
-this.RPanel.MBSystem;
+this.RPanel.Zones;
 
 // Call a specific Zone (Zone x)
 let Zone = this.RPanel.Zones.ById(x)
@@ -15,7 +15,7 @@ Zone 1 has an Id of 1 (no offset).*
 
 The call can also be done in a more traditional way with an Array; in this case you will have to manage yourself the exception which could occur when calling a non-existent zone.
 
-## Propriétés
+## Properties
 The Zone Object has several public properties accessible via its instance:
 
 ```
