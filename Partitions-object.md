@@ -88,6 +88,11 @@ this.Partition.Trouble = false;
 Each of the preceding states is linked to a specific event.
 In addition to these specific events, a general event is also issued and includes the type of events that triggered.
 ```
+
+this.RPanel.PArtitions.on('PStatusChanged', (Id, EventStr) => {
+    console.log(`Partitions Status Changed :\n Partition Id ${Id}\n New Status: ${EventStr}`);
+});
+
 // Listen specific event for Partition Id 1
 let Monitored_Part = this.RPanel.Partitions.ById(1);
 
