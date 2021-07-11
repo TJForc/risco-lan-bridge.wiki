@@ -5,7 +5,7 @@ This Object has several properties and events allowing to know at any time the s
 this.RPanel.MBSystem;
 ```
 
-## Propriétés
+## Properties
 ```
 // String : Indicates the name of the system as defined in its programming.
 this.MBSystem.Label;
