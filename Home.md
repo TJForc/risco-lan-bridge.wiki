@@ -6,7 +6,7 @@ Welcome to the risco-lan-bridge wiki!
 
 [Peripheral Devices](https://github.com/TJForc/risco-lan-bridge/wiki/Peripheral-devices)
 
-> [System Panel Object](https://github.com/TJForc/risco-lan-bridge/wiki/System-Panel-Object)
+> [System Object](https://github.com/TJForc/risco-lan-bridge/wiki/System-Object)
 
 > Zones
 
