@@ -24,7 +24,7 @@ this.RPanel.Partitions;
 let Partition = this.RPanel.Partitions[x - 1]
 ```
 
-## Propriétés
+## Properties
 
 ```
 // Integer : Partition Number
