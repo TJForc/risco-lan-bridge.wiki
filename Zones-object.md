@@ -91,7 +91,7 @@ this.Zone.Techno;
 Each of the preceding states is linked to a specific event.
 In addition to these specific events, a general event is also issued and includes the type of events that triggered.
 ```
-this.RPanel.Zones.on('ZStatusChanged', (EventStr) => {
+this.RPanel.Zones.on('ZStatusChanged', (Id, EventStr) => {
     console.log(`Zones Status Changed :\n Zone Id ${Id}\n New Status: ${EventStr}`);
 });
 
