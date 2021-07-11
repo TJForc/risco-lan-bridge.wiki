@@ -15,6 +15,9 @@ For the moment, it is not possible to use the functionalities of Groups of Risco
 For more information on each type of device, please refer to the corresponding pages:
 
 [System Object](https://github.com/TJForc/risco-lan-bridge/wiki/System-Object)
+
 [Zones Object](https://github.com/TJForc/risco-lan-bridge/wiki/Zones-object)
+
 [Outputs Object](https://github.com/TJForc/risco-lan-bridge/wiki/Outputs-object)
+
 [Partitions Object](https://github.com/TJForc/risco-lan-bridge/wiki/Partitions-object)
