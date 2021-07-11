@@ -96,7 +96,7 @@ this.RPanel.Zones.on('ZStatusChanged', (Id, EventStr) => {
 });
 
 // Listen specific event for zone Id 1
-let  Monitored_Zone = AgilityPanel.Zones.ById(1);
+let  Monitored_Zone = this.RPanel.Zones.ById(1);
 
 // this.Zone.Open => Open || Closed
 Monitored_Zone.on('Open', (Id) => {
