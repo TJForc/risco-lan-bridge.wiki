@@ -16,6 +16,8 @@ Zone 1 has an Id of 1 (no offset).*
 The call can also be done in a more traditional way with an Array; in this case you will have to manage yourself the exception which could occur when calling a non-existent zone.
 
 ## Propriétés
+The Zone Object has several public properties accessible via its instance:
+
 ```
 // Integer : Zone Number
 this.Zone.Id;
