@@ -15,6 +15,16 @@ Zone 1 has an Id of 1 (no offset).*
 
 The call can also be done in a more traditional way with an Array; in this case you will have to manage yourself the exception which could occur when calling a non-existent zone.
 
+But in this case it is also necessary to take into account that the index of the Array starts at 0 :
+
+```
+// Partitions Object
+this.RPanel.Zones;
+
+// Call a specific Zone (Zone x)
+let Zone = this.RPanel.Zones[x - 1]
+```
+
 ## Properties
 The Zone Object has several public properties accessible via its instance:
 
