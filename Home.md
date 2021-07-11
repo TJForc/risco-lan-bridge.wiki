@@ -8,11 +8,11 @@ Welcome to the risco-lan-bridge wiki!
 
 > [System Object](https://github.com/TJForc/risco-lan-bridge/wiki/System-Object)
 
-> Zones
+> [Zones Object](https://github.com/TJForc/risco-lan-bridge/wiki/Zones-object)
 
-> Outputs
+> [Outputs Object](https://github.com/TJForc/risco-lan-bridge/wiki/Outputs-object)
 
-> Partitions
+> [Partitions Object](https://github.com/TJForc/risco-lan-bridge/wiki/Partitions-object)
 
 [FAQ](https://github.com/TJForc/risco-lan-bridge/wiki/FAQ)
 
