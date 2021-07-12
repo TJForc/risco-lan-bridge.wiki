@@ -235,6 +235,8 @@ Monitored_Part.on('Ok', (Id) => {
 
 ## Commands
 
+### Method 1
+
 The Partition is an Object with which you can interact to Arm/Disarm it.
 Arming can be total (away) or partial (stay).
 
@@ -243,11 +245,11 @@ This is done using the 'ArmPart' or 'DisarmPart' functions of the Risco Panel ob
 ```
 // For arming, you must provide both the Partition ID and the desired arming type
 // 0 => Full Arm
-// 1 => PArtial Arm (Stay at Home)
+// 1 => Partial Arm (Stay at Home)
 if (await  this.RPanel.ArmPart(1, 0)) {
 	console.log('Partition Successfully Armed/Disarmed');
 } else {
-	console.log('Error on PArtition Arming/Disaming');
+	console.log('Error on Partition Arming/Disaming');
 }
 
 // Request to Disarm Partition Id 1
@@ -256,5 +258,34 @@ if (await  this.RPanel.DisarmPart(1)) {
 	console.log('Partition Successfully Armed/Disarmed');
 } else {
 	console.log('Error on PArtition Arming/Disaming');
+}
+```
+
+### Method 2
+
+You can also perform a direct command from the Object Partition:
+```
+// We want to Test with Partition 1:
+let TestPart = this.RPanel.Partitions.ById(1);
+
+// Full Arm
+if (await TestPart.Arm()) {
+    console.log('Partition Successfully Armed');
+} else {
+	console.log('Error on Partition Arming');
+}
+
+// Stay Arm
+if (await TestPart.Stay()) {
+    console.log('Partition Successfully Armed');
+} else {
+	console.log('Error on Partition Arming');
+}
+
+// Disarm
+if (await TestPart.Disarm()) {
+    console.log('Partition Successfully Armed');
+} else {
+	console.log('Error on Partition Arming');
 }
 ```
