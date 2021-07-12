@@ -202,6 +202,7 @@ Monitored_Zone.on('ZoneUsed', (Id) => {
 
 ## Commands
 
+### Method 1
 The zone is an Object with which you can interact to define it in the Bypassed state or not.
 
 However, it is not possible to define the desired state, we can just toggle its state; it will therefore be necessary to check the state of the zone before switching its state if you want to put it in one of the two possible states.
@@ -216,5 +217,19 @@ if ((this.RPanel.Zones.ById(1)).Bypass) {
 	} else {
 		console.log('Error on Zone Bypass Toggle');
 	}
+}
+```
+
+### Method 2
+
+You can also perform a direct command from the Object Zone:
+```
+// We want to Bypass zone 1:
+let TestZone = this.RPanel.Zones.ById(1);
+
+if (await TestZone.ToggleBypass()) {
+    console.log('Zone Bypass Successfully Toggled');
+} else {
+	console.log('Error on Zone Bypass Toggle');
 }
 ```
