@@ -63,6 +63,8 @@ Monitored_Output.on('Deactived', (Id) => {
 
 ## Commands
 
+### Method 1
+
 The Output is an Object with which you can interact to Toggle state.
 
 However, as with zones, it is not possible to set the desired state, we can just toggle its state; it will therefore be necessary to check the state of the output before switching its state if you want to put it in one of the two possible states (is not required for pulsed outputs since these outputs do not really have a fixed state ).
@@ -74,5 +76,19 @@ if (await  this.RPanel.ToggleOutput(1)) {
 	console.log('Output Successfully Toggled');
 } else {
 	console.log('Error on Output Toggle');
+}
+```
+
+### Method 2
+
+You can also perform a direct command from the Object Output:
+```
+// We want to Test with Output 1:
+let TestOutput = this.RPanel.Outputs.ById(1);
+
+if (await TestOutput.ToggleOutput()) {
+    console.log('Output Successfully Toggled');
+} else {
+	console.log('Error onToggle Output');
 }
 ```
